@@ -1,8 +1,8 @@
 # Klastos Study & Temporal HS — Algorithmic Scheduling & Cognitive Architecture
 
 [![Live WebApp](https://img.shields.io/badge/Live%20Platform-klastos.khuman.app-8b5cf6)](https://klastos.khuman.app)
-[![Ecosystem](https://img.shields.io/badge/Ecosystem-K--HS%20%2F%2F%20Human%20System-0ea5e9)](https://github.com/gerardofrancescocesta-bot/K-Human-System)
-[![Companion](https://img.shields.io/badge/Sibling%20Platform-Kairos%20Financial%20HS-10b981)](https://github.com/gerardofrancescocesta-bot/Kairos-HS)
+[![Ecosystem](https://img.shields.io/badge/Ecosystem-K--HS%20%2F%2F%20Human%20System-0ea5e9)](https://github.com/gerardofcesta/K-Human-System)
+[![Companion](https://img.shields.io/badge/Sibling%20Platform-Kairos%20Financial%20HS-10b981)](https://github.com/gerardofcesta/Kairos-HS)
 [![Security](https://img.shields.io/badge/Security-Zero--IDOR%20%7C%20OWASP%20ASVS%20L2-16a34a)](docs/SRS_AND_SANDBOX_SECURITY.md)
 
 **Klastos Study & Temporal HS** (from Ancient Greek *κλαστός*, "broken down into manageable fragments") is a deterministic temporal operating system, spaced-repetition cognitive workspace, and physical performance tracker within **[K-HS // Human System](https://khuman.app)**.
