@@ -18,19 +18,19 @@ Rather than acting as a passive calendar or static to-do list, Klastos decompose
 ```mermaid
 flowchart TB
     subgraph SURFACES["Multi-Device Responsive Shell (Zero-Sourcemap React 18)"]
-        WKS["Desktop Workstation (>=768px)\nCollapsible Shell · Day-First Side-Panel Planner · 3-Level Skill Tree"]
-        COMP["Mobile Companion (<768px)\n4 Essential Tabs: Agenda · Offline Audio Focus · Gym · Profile"]
+        WKS["Desktop Workstation (>=768px) — Collapsible Shell · Day-First Planner · 3-Level Skill Tree"]
+        COMP["Mobile Companion (<768px) — 4 Tabs: Agenda · Offline Audio Focus · Gym · Profile"]
     end
 
     subgraph ENGINE["Klastos Core Domain Engines (FastAPI + Pydantic v2)"]
-        PERIO["PERIO Liquid Scheduler\n30-Day Rolling Solver · Post-Workout Energy Rule · 5s Atomic Undo"]
-        SRS["Active Recall SRS & Skill Loop\nLesson -> Quiz -> Retention Interval Scheduling"]
-        GYM["Biomechanics & Gym Engine\nProgressive Overload · Epley/Brzycki 1RM · Tonnage & Rest Timer"]
-        PDF["Hardened PDF & Calendar Studio\nNetwork-Blocked Chromium Sandbox (15s cap) · 256-bit webcal:// .ics"]
+        PERIO["PERIO Liquid Scheduler — 30-Day Rolling Solver · Post-Workout Rule · 5s Undo"]
+        SRS["Active Recall SRS Loop — Lesson -> Quiz -> Retention Interval Scheduling"]
+        GYM["Biomechanics & Gym Engine — Progressive Overload · 1RM · Tonnage & Rest Timer"]
+        PDF["Hardened PDF & Calendar Studio — Network-Blocked Sandbox (15s cap) · 256-bit .ics"]
     end
 
     subgraph TENANT["Multi-Tenant Persistence & Isolation"]
-        GUARD["Zero-IDOR Tenant Dependency\nArgon2id · Anti-CSRF · Strict user_id Scoping"]
+        GUARD["Zero-IDOR Tenant Dependency — Argon2id · Anti-CSRF · Strict user_id Scoping"]
         DB[("SQLite WAL / PostgreSQL Ready")]
     end
 

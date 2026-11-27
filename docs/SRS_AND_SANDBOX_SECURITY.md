@@ -10,9 +10,9 @@ $$k' = \begin{cases} 0 & \text{if } q = \text{Fail} \\ k & \text{if } q = \text{
 scheduling the next review at $t_{\text{next}} = t_{\text{now}} + I_{\min(k', |I|-1)}$.
 
 ### Biomechanical 1RM & Volume Tracking
-For working set load $W$ and repetitions $r \in [1, 15]$, estimated one-rep maximum ($\widehat{\text{1RM}}$) and session volume ($V$) are tracked as:
+For working set load $W$ and repetitions $r \in [1, 15]$, estimated one-rep maximum ($\mathrm{1RM}$) and session volume ($V$) are tracked as:
 
-$$\widehat{\text{1RM}}_{\text{Epley}} = W \left(1 + \frac{r}{30}\right), \qquad V_{\text{muscle}}(w) = \sum_{s \in \mathcal{S}_w} W_s \cdot r_s$$
+$$\mathrm{1RM}_{\mathrm{Epley}} = W \left(1 + \frac{r}{30}\right), \qquad V_{\mathrm{muscle}}(w) = \sum_{s \in \mathcal{S}_w} W_s \cdot r_s$$
 
 highlighting progressive overload plateaus and automatically pre-filling target weights/reps for the next microcycle.
 
